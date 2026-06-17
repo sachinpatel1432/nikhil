@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil Singh | Electronics & IoT Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Nikhil Singh, an Electronics & Communication Engineering student specializing in IoT, Embedded Systems, and Automation.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="circuit-loader"></div>
+            <p>Initializing Systems...</p>
+        </div>
+    </div>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">NS<span>.</span></a>
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-text-content">
+                    <span class="welcome-tag">Welcome to my Tech Space</span>
+                    <h1>Hi, I'm <span class="highlight">Nikhil Singh</span></h1>
+                    <h2>I am a <span id="typing-text"></span><span class="cursor">&nbsp;</span></h2>
+                    <p class="hero-desc">Passionate about designing and developing embedded systems, IoT applications, and smart automation solutions that bridge the gap between hardware and real-world innovation.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">Contact Me <i class="fas fa-paper-plane"></i></a>
+                        <a href="nikhilsinghresume-1.pdf" class="btn btn-secondary" download>Download CV <i class="fas fa-download"></i></a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/nikhilsingh112005" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="mailto:nikhilsingh112005@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image-content">
+                    <div class="image-wrapper">
+                        <svg class="schematic-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" stroke="var(--cyan-glow)" stroke-width="0.5" fill="none" stroke-dasharray="4"/>
+                            <path d="M10 50 H90 M50 10 V90" stroke="var(--cyan-glow)" stroke-width="0.2" opacity="0.5"/>
+                        </svg>
+                        <div class="profile-placeholder">
+                            <i class="fas fa-microchip microchip-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-card glass">
+                    <div class="about-icon-box">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                    <div class="about-text">
+                        <p>Electronics and Communication Engineering graduate and IoT & Embedded Systems Trainer with practical experience in Arduino programming, sensor interfacing, circuit simulation using Proteus, and hardware prototyping. Passionate about delivering hands-on technical training, developing automation solutions, and transforming engineering concepts into real-world applications. Strong analytical, communication, and problem-solving skills with a commitment to continuous growth and innovation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 – 2026</div>
+                        <h3>B.Tech in Electronics & Communication Engineering</h3>
+                        <h4>Allenhouse Institute of Technology (Kanpur Uttar Pradesh)</h4>
+                        <p>Focusing on Technical Training, Embedded Systems Development, Circuit Simulation using Proteus, and Industry-Oriented IoT Projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Technical Expertise</h2>
+                
+                <h3 class="skills-subtitle">Hard Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-card glass" data-skill="85">
+                        <div class="skill-info"><span>Embedded Systems</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="90">
+                        <div class="skill-info"><span>IoT Development</span><span>90%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="92">
+                        <div class="skill-info"><span>Arduino IDE</span><span>92%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="88">
+                        <div class="skill-info"><span>Proteus Software</span><span>88%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="85">
+                        <div class="skill-info"><span>Circuit Simulation</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="90">
+                        <div class="skill-info"><span>Sensor Interfacing</span><span>90%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="80">
+                        <div class="skill-info"><span>UART Communication</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="78">
+                        <div class="skill-info"><span>SPI Communication</span><span>78%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="82">
+                        <div class="skill-info"><span>I2C Communication</span><span>82%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="85">
+                        <div class="skill-info"><span>Microcontrollers</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                    <div class="skill-card glass" data-skill="88">
+                        <div class="skill-info"><span>Hardware Troubleshooting</span><span>88%</span></div>
+                        <div class="progress-bar"><div class="progress"></div></div>
+                    </div>
+                </div>
+
+                <h3 class="skills-subtitle">Soft Skills</h3>
+                <div class="soft-skills-container">
+                    <span class="soft-tag glass"><i class="fas fa-users"></i> Leadership</span>
+                    <span class="soft-tag glass"><i class="fas fa-brain"></i> Problem Solving</span>
+                    <span class="soft-tag glass"><i class="fas fa-chart-line"></i> Analytical Thinking</span>
+                    <span class="soft-tag glass"><i class="fas fa-hourglass-half"></i> Time Management</span>
+                    <span class="soft-tag glass"><i class="fas fa-hands-helping"></i> Team Work</span>
+                    <span class="soft-tag glass"><i class="fas fa-hands-helping"></i> Teaching</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card glass">
+                        <div class="project-image">
+                            <div class="img-placeholder">
+                                <i class="fas fa-charging-station project-icon"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Hand Gesture Control Home Automation System</h3>
+                            <p class="project-desc">Developed a gesture-controlled home automation system using Arduino and sensors for touchless control of electrical appliances. Integrated hardware and software modules to perform real-time gesture recognition and smart automation.</p>
+                            
+                            <h4 class="specs-title">Key Features:</h4>
+                            <ul class="features-list">
+                                <li><i class="fas fa-circle-check"></i> Gesture Recognition</li>
+                                <li><i class="fas fa-circle-check"></i> Arduino Based Control</li>
+                                <li><i class="fas fa-circle-check"></i> IoT Enabled System</li>
+                                <li><i class="fas fa-circle-check"></i> Smart Home Automation</li>
+                                <li><i class="fas fa-circle-check"></i> Real-Time Processing</li>
+                            </ul>
+
+                            <div class="tags">
+                                <span class="tag">Arduino</span>
+                                <span class="tag">Sensors</span>
+                                <span class="tag">Embedded C</span>
+                                <span class="tag">IoT</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="experience-card glass">
+                    <div class="exp-header">
+                        <div>
+                            <h3>Embedded System Intern</h3>
+                            <h4>Mecatredz Technology, Lucknow</h4>
+                        </div>
+                        <span class="exp-badge">Internship</span>
+                    </div>
+                    <ul class="responsibilities-list">
+                        <li>Designed Arduino Uno based embedded systems for automated control cycles.</li>
+                        <li>Developed and optimized real-time embedded software applications.</li>
+                        <li>Managed peripheral Sensor Interfacing matrices with hardware abstraction layers.</li>
+                        <li>Executed core IoT Integration pipelines for remote metrics tracking.</li>
+                        <li>Implemented standard serial bus infrastructures: UART, SPI, and I2C Protocols.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="certifications-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Training & Certifications</h2>
+                <div class="cert-grid">
+                    <div class="cert-card glass">
+                        <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3>Internet of Things (IoT)</h3>
+                        <h4>Softronic Automation</h4>
+                        <span class="cert-date">Oct 2024 – Nov 2024</span>
+                        <div class="cert-highlights">
+                            <h5>Key Components Covered:</h5>
+                            <ul>
+                                <li>Sensor Integration</li>
+                                <li>Cloud Connectivity Protocols</li>
+                                <li>Microcontrollers Programming</li>
+                                <li>Practical IoT Architectural Applications</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="cert-card glass">
+                        <div class="cert-icon"><i class="fas fa-square-root-variable"></i></div>
+                        <h3>MATLAB Training</h3>
+                        <h4>Softronic Automation</h4>
+                        <span class="cert-date">May 2024 – June 2024</span>
+                        <div class="cert-highlights">
+                            <h5>Key Components Covered:</h5>
+                            <ul>
+                                <li>Digital Image Processing</li>
+                                <li>Mathematical Modeling</li>
+                                <li>Engineering Simulations</li>
+                                <li>Advanced Data Visualization</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="achievements-section scroll-reveal">
+            <div class="container achievements-grid">
+                <div class="counter-card glass">
+                    <div class="counter-number" data-target="2">0</div>
+                    <div class="counter-label">Trainings Completed</div>
+                </div>
+                <div class="counter-card glass">
+                    <div class="counter-number" data-target="5">0</div>
+                    <div class="counter-label">Projects Completed</div>
+                </div>
+                <div class="counter-card glass">
+                    <div class="counter-number" data-target="1">0</div>
+                    <div class="counter-label">Internships Done</div>
+                </div>
+                <div class="counter-card glass">
+                    <div class="counter-number" data-target="12">0</div>
+                    <div class="counter-label">Technical Skills</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <div class="info-item glass">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Kaushambi, Uttar Pradesh, India</p>
+                            </div>
+                        </div>
+                        <div class="info-item glass">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 9370716902</p>
+                            </div>
+                        </div>
+                        <div class="info-item glass">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>nikhilsingh112005@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item glass">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p><a href="https://www.linkedin.com/in/nikhilsingh112005" target="_blank" class="accent-link">connect/nikhil-singh</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel glass">
+                        <form id="portfolio-contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" required placeholder="Your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" required placeholder="Your email address">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" required placeholder="Project or opportunity title">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" required placeholder="Write your message details here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Hardware Message <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Nikhil Singh<span>.</span></h3>
+                <p>Electronics & IoT Systems Engineering Student Portfolio.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4>Social Grid</h4>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/nikhilsingh112005" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nikhil Singh. All Rights Reserved. Engineered with Passion.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html> 
